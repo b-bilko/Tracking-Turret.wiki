@@ -40,7 +40,7 @@ NOT WORKING
 
 `sudo pip install git+https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library `
 
-
+Alternative: https://github.com/adafruit/Adafruit_CircuitPython_MotorKit
 
 
 ## Install OpenCV
