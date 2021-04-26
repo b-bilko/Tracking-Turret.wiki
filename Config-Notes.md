@@ -2,7 +2,9 @@ OS: https://github.com/davesteele/comitup
 
 
 
-Adding Gui and xrdp from this guide: https://linuxize.com/post/how-to-install-xrdp-on-raspberry-pi/
+**Adding Gui and xrdp **
+
+(from this guide: https://linuxize.com/post/how-to-install-xrdp-on-raspberry-pi/ )
 
 `sudo apt-get install raspberrypi-ui-mods xinit xserver-xorg`
 
@@ -12,8 +14,22 @@ Adding Gui and xrdp from this guide: https://linuxize.com/post/how-to-install-xr
 
 `sudo adduser xrdp ssl-cert  `
 
+**Setup I2C on your Raspberry Pi**
+
+https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
+
+Install the Adafruit stepper motor HAT library.
+
+NOT WORKING 
+
+`sudo pip install git+https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library `
+
+
 
 Open CV: https://www.pyimagesearch.com/2018/09/19/pip-install-opencv/
 
-Open CV Environment with:
+pip3 install --upgrade pip
+pip3 install opencv-python
+
+sudo apt-get install libatlas3-base
 
