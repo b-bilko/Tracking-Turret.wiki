@@ -2,7 +2,7 @@ OS: https://github.com/davesteele/comitup
 
 
 
-**Adding Gui and xrdp **
+## Adding Gui and xrdp
 
 (from this guide: https://linuxize.com/post/how-to-install-xrdp-on-raspberry-pi/ )
 
@@ -14,16 +14,31 @@ OS: https://github.com/davesteele/comitup
 
 `sudo adduser xrdp ssl-cert  `
 
-**Setup I2C on your Raspberry Pi**
+## Setup I2C on your Raspberry Pi
 
 https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c
 
-Install the Adafruit stepper motor HAT library.
+
+`sudo apt-get install -y python-smbus`
+`sudo apt-get install -y i2c-tools`
+
+`sudo raspi-config `
+
+and follow the prompts to install i2c support for the ARM core and linux kernel
+
+
+
+
+## Install the Adafruit stepper motor HAT library.
 
 NOT WORKING 
 
 `sudo pip install git+https://github.com/adafruit/Adafruit-Motor-HAT-Python-Library `
 
+
+
+
+## Install OpenCV
 
 
 Open CV: https://www.pyimagesearch.com/2018/09/19/pip-install-opencv/
