@@ -48,8 +48,9 @@ NOT WORKING
 
 Open CV: https://www.pyimagesearch.com/2018/09/19/pip-install-opencv/
 
-pip3 install --upgrade pip
-pip3 install opencv-python
+`pip3 install --upgrade pip`
+
+`pip3 install opencv-python`
 
 sudo apt-get install libatlas3-base
 
