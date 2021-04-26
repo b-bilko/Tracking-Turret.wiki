@@ -26,6 +26,11 @@ https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configurin
 
 and follow the prompts to install i2c support for the ARM core and linux kernel
 
+## Install Python and Pip
+
+`sudo apt install python3 idle3`
+
+`sudo apt install python3-pip`
 
 
 
