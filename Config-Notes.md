@@ -54,3 +54,10 @@ Open CV: https://www.pyimagesearch.com/2018/09/19/pip-install-opencv/
 
 sudo apt-get install libatlas3-base
 
+
+##Pinouts
+
+Pin 12 = Firing Relay 
+Pin 13 = X Axis Limit 
+Pin 14 = Y Axis Limit 
+Pin 21 = LED Data Pin
